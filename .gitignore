@@ -1,0 +1,4 @@
+data/
+results/*.npy
+results/client.log
+__pycache__/
