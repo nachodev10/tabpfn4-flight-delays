@@ -2,3 +2,5 @@ data/
 results/*.npy
 results/client.log
 __pycache__/
+results/out_*.txt
+results/*start*.txt
